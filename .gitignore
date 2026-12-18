@@ -1,0 +1,48 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset
+data/raw/
+data/processed/
+
+# Generated outputs
+outputs/
+
+# Models: exclude everything except the four selected Experiment D checkpoints
+models/*
+!models/multivariate_d/
+!models/reproducibility/
+
+models/multivariate_d/*
+!models/multivariate_d/multivariate_d_lstm_s1_best.pth
+
+models/reproducibility/*
+!models/reproducibility/exp_d_seed21/
+!models/reproducibility/exp_d_seed42/
+!models/reproducibility/exp_d_seed123/
+
+models/reproducibility/exp_d_seed21/*
+models/reproducibility/exp_d_seed42/*
+models/reproducibility/exp_d_seed123/*
+!models/reproducibility/exp_d_seed21/multivariate_d_lstm_s1_best.pth
+!models/reproducibility/exp_d_seed42/multivariate_d_lstm_s1_best.pth
+!models/reproducibility/exp_d_seed123/multivariate_d_lstm_s1_best.pth
+
+# Other
+.env
+*.log
+.DS_Store
+Thumbs.db
